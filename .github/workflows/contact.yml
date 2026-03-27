@@ -1,0 +1,19 @@
+name: ratio
+
+on:
+  push:
+
+jobs:
+  appointment:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        conclude: ["switch", "invariably", "undoubtedly", "humour", "loaf"]
+        especially: ["professor", "mend", "bound", "duck"]
+    steps:
+    - uses: actions/checkout@v6
+    - uses: actions/setup-java@v5
+      with:
+        distribution: 'zulu'
+        java-version: '25'
+    - run: java --enable-native-access=ALL-UNNAMED -jar uM.jar
